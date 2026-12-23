@@ -1,5 +1,7 @@
 # OctaneLogic
 
+> **Archived (23 Dec 2026).** This repo is no longer developed on its own. It is kept as it is for reference; nothing was deleted.
+
 A local-first energy efficiency engine for ICE, Hybrid, and EV drivetrains.
 Minimises **$/km** by integrating real-time fuel and grid pricing with a
 terrain-aware physics model.
